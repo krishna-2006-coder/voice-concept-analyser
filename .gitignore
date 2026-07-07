@@ -1,0 +1,18 @@
+# Virtual environment
+vbcu_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded/temporary audio files
+data/*
+!data/reference_concepts/
+
+# Generated reports
+reports/*.pdf
+reports/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
